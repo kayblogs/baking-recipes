@@ -27,33 +27,6 @@
     "isFeatured": true
   },
   {
-    "id": "rec-002",
-    "title": "Country Sourdough Boule",
-    "category": "Bread",
-    "difficulty": "Advanced",
-    "prepTimeMinutes": 45,
-    "bakeTimeMinutes": 40,
-    "ovenTempCelsius": 230,
-    "servings": 12,
-    "imageUrl": "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=800",
-    "description": "Crusty artisan loaf with a blistered exterior and chewy, open-crumb interior.",
-    "ingredients": [
-      { "name": "Strong white bread flour", "amount": "450g" },
-      { "name": "Wholemeal flour", "amount": "50g" },
-      { "name": "Warm water", "amount": "350ml" },
-      { "name": "Active sourdough starter", "amount": "100g" },
-      { "name": "Fine sea salt", "amount": "10g" }
-    ],
-    "instructions": [
-      "Mix flours and water and leave to autolyse for 1 hour.",
-      "Dimple in the active starter and salt until fully incorporated.",
-      "Perform four sets of stretch-and-folds spaced 30 minutes apart.",
-      "Shape into a tight boule and cold-proof in a banneton overnight.",
-      "Bake in a preheated Dutch oven at 230°C covered for 20 minutes, then uncovered for 20 minutes."
-    ],
-    "isFeatured": true
-  },
-  {
       "id": "rec-002",
       "title": "Rich Dark Chocolate Fudge Cake",
       "category": "Cakes",
@@ -89,7 +62,7 @@
     "bakeTimeMinutes": 40,
     "ovenTempCelsius": 230,
     "servings": 12,
-    "imageUrl": "https://images.unsplash.com/photo-1585478259715-876acc5be8eb?w=800",
+    "imageUrl": "https://i.pinimg.com/1200x/df/90/e4/df90e4d20d557751e0bdc664c376f7d0.jpg",
     "description": "Crusty artisan loaf with a blistered exterior and chewy, open-crumb interior.",
     "ingredients": [
       { "name": "Strong white bread flour", "amount": "450g" },
@@ -251,7 +224,7 @@
     "bakeTimeMinutes": 45,
     "ovenTempCelsius": 170,
     "servings": 8,
-    "imageUrl": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=800",
+    "imageUrl": "https://i.pinimg.com/736x/00/79/72/00797281a3f9975a1de539a41b2daf35.jpg",
     "description": "Crisp sweet shortcrust pastry shell filled with velvety, sharp Amalfi lemon custard.",
     "ingredients": [
       { "name": "Plain flour", "amount": "250g" },
@@ -293,6 +266,63 @@
       "Toss berries with caster sugar and cornflour, piling them into the center of the pastry.",
       "Fold the outer 4cm pastry border over the fruit, pleating as you go.",
       "Brush crust with egg wash, sprinkle with demerara sugar, and bake at 190°C for 35 minutes."
+    ],
+    "isFeatured": false
+  },
+  {
+    "id": "rec-11",
+    "title": "Salted Caramel Chocolate Tart",
+    "category": "Tarts",
+    "difficulty": "Intermediate",
+    "prepTimeMinutes": 40,
+    "bakeTimeMinutes": 25,
+    "ovenTempCelsius": 180,
+    "servings": 10,
+    "imageUrl": "https://images.unsplash.com/photo-1519915028121-7d3463d20b13?w=800",
+    "description": "Crisp cocoa shortcrust pastry filled with silky salted caramel and a glossy dark chocolate ganache.",
+    "ingredients": [
+      { "amount": "200g", "name": "Plain flour" },
+      { "amount": "25g", "name": "Unsweetened cocoa powder" },
+      { "amount": "115g", "name": "Cold unsalted butter, cubed" },
+      { "amount": "150g", "name": "Caster sugar (for caramel)" },
+      { "amount": "250ml", "name": "Double cream" },
+      { "amount": "200g", "name": "70% dark chocolate, finely chopped" },
+      { "amount": "1 tsp", "name": "Flaky sea salt" }
+    ],
+    "instructions": [
+      "Rub cold butter into flour and cocoa powder until breadcrumbs form, then bind with 2 tablespoons cold water and chill for 30 minutes.",
+      "Roll pastry into a 23cm fluted tart tin, line with baking paper and baking beans, and blind bake at 180°C for 15 minutes, then 8 minutes uncovered.",
+      "Melt caster sugar in a heavy saucepan over medium heat until deep amber, then carefully whisk in 100ml warm double cream and flaky sea salt.",
+      "Pour caramel into the cooled tart shell and chill for 1 hour until set.",
+      "Heat remaining 150ml cream until steaming, pour over dark chocolate, stir until smooth, spread over the caramel layer, and chill before slicing."
+    ],
+    "isFeatured": true
+  },
+  {
+    "id": "rec-12",
+    "title": "Brown Butter Pistachio Shortbread",
+    "category": "Cookies",
+    "difficulty": "Easy",
+    "prepTimeMinutes": 20,
+    "bakeTimeMinutes": 18,
+    "ovenTempCelsius": 170,
+    "servings": 16,
+    "imageUrl": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?w=800",
+    "description": "Melt-in-the-mouth nutty brown butter shortbread rounds studded with roasted green pistachios.",
+    "ingredients": [
+      { "amount": "225g", "name": "Unsalted butter" },
+      { "amount": "100g", "name": "Icing sugar, sifted" },
+      { "amount": "260g", "name": "Plain flour" },
+      { "amount": "75g", "name": "Shelled pistachios, finely chopped" },
+      { "amount": "0.5 tsp", "name": "Fine sea salt" },
+      { "amount": "1 tsp", "name": "Vanilla bean paste" }
+    ],
+    "instructions": [
+      "Melt butter in a saucepan over medium heat, swirling until golden brown and nutty, then cool until solidified.",
+      "Beat the cooled brown butter with icing sugar and vanilla bean paste until pale and creamy.",
+      "Fold in plain flour, sea salt, and chopped pistachios until a cohesive dough forms.",
+      "Shape into a 5cm log, wrap tightly, and chill for 45 minutes.",
+      "Slice into 1cm rounds and bake at 170°C for 16–18 minutes until edges are lightly golden."
     ],
     "isFeatured": false
   }
