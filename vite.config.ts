@@ -1,7 +1,11 @@
-import react from '@vitejs/plugin-react'
-import { defineConfig } from 'vite'
+import { defineConfig } from 'vitest/config';
+import react from '@vitejs/plugin-react';
 
-// https://vite.dev/config/
 export default defineConfig({
+  base: '/baking-recipes/',
   plugins: [react()],
-})
+  test: {
+    environment: 'jsdom',
+    setupFiles: './src/tests/setup.ts',
+  },
+});
